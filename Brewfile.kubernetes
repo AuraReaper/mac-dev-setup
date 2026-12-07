@@ -1,0 +1,4 @@
+# Kubernetes tooling (no work-specific cloud CLIs or credentials)
+brew "kubernetes-cli"
+brew "helm"
+brew "k9s"

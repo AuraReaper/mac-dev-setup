@@ -1,0 +1,5 @@
+# GUI applications
+cask "ghostty"
+cask "zed"
+cask "obsidian"
+cask "orbstack"
